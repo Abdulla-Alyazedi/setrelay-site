@@ -22,6 +22,8 @@
     document.getElementById('verification-icon').classList.add('error');
     document.getElementById('verification-heading').textContent = 'Check your email verification';
     document.getElementById('verification-description').textContent =
-      'This link could not be completed. It may have already been used or expired. Return to the original SetRelay app and tap “Check verification again”. If needed, request a new code.';
+      'This link may have already been used or expired. If your account is already set up, no further action is needed. Otherwise, open SetRelay to check your verification or request a new code.';
+    const note = document.querySelector('.note');
+    if (note) note.textContent = 'If the app does not open, switch back to SetRelay manually.';
   }
 })();
