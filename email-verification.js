@@ -20,8 +20,8 @@
   if (hasError) {
     document.getElementById('verification-icon').textContent = '!';
     document.getElementById('verification-icon').classList.add('error');
-    document.getElementById('verification-heading').textContent = 'Verification link unavailable';
+    document.getElementById('verification-heading').textContent = 'Check your email verification';
     document.getElementById('verification-description').textContent =
-      'This link could not be completed. Return to SetRelay to check your email or request a new verification code.';
+      'This link could not be completed. It may have already been used or expired. Return to the original SetRelay app and tap “Check verification again”. If needed, request a new code.';
   }
 })();
