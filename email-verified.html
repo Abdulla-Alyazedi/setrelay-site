@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex,nofollow">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; base-uri 'none'; object-src 'none'; form-action 'none'">
+  <title>Email verification — SetRelay</title>
+  <link rel="stylesheet" href="email-verification.css">
+  <script src="email-verification.js" defer></script>
+</head>
+<body>
+  <main>
+    <div class="brand" aria-label="SetRelay">Set<span>Relay</span></div>
+    <div class="status" id="verification-icon" aria-hidden="true">↗</div>
+    <h1 id="verification-heading">Return to SetRelay</h1>
+    <p id="verification-description">Return to the app to confirm your email verification and finish saving your Yo-Yo result.</p>
+    <div class="card">
+      <a class="open" href="setrelay://guest-save?verificationReturn=1" rel="noreferrer">Open SetRelay</a>
+    </div>
+    <p class="note">If the app does not open, switch back to SetRelay manually and tap “Check verification again”.</p>
+  </main>
+</body>
+</html>
